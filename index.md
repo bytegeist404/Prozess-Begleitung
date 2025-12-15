@@ -1,5 +1,5 @@
 # Kresse Wachstumsoptimierung
-
+[Plakat PDF](pdfs/prozess_begleitung.pdf)
 ## Einleitung
 Dieser Versuch untersucht, ob einfache Haushaltsreste als natürliche Düngemittel das Wachstum von Kresse signifikant fördern können. Getestet wurden drei organische Dünger – Bananenschalenwasser, Espressosatzwasser und Teesatzwasser – im direkten Vergleich mit Leitungswasser als Kontrollgruppe. Ziel war es, die Wirksamkeit dieser nachhaltigen Alternativen zu alltäglichen Düngemitteln zu bewerten.
 
