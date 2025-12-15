@@ -1,98 +1,146 @@
-# Kresse Wachstumsoptimierung
+# Kresse – Optimierung des Wachstums durch Haushaltsdünger
 [Plakat PDF](pdfs/prozess_begleitung.pdf)
+
 ## Einleitung
-Dieser Versuch untersucht, ob einfache Haushaltsreste als natürliche Düngemittel das Wachstum von Kresse signifikant fördern können. Getestet wurden drei organische Dünger – Bananenschalenwasser, Espressosatzwasser und Teesatzwasser – im direkten Vergleich mit Leitungswasser als Kontrollgruppe. Ziel war es, die Wirksamkeit dieser nachhaltigen Alternativen zu alltäglichen Düngemitteln zu bewerten.
+Ziel dieses Experiments war es zu untersuchen, ob **alltägliche organische Haushaltsreste** als einfache, nachhaltige Düngemittel das Wachstum von Kresse messbar verbessern können. Im Fokus stand dabei insbesondere die **Keimphase**, da diese als besonders sensibel gegenüber Umwelt- und Nährstoffbedingungen gilt.
+
+Verglichen wurden drei natürliche Dünger – **Bananenschalenwasser**, **Espressosatzwasser** und **Teesatzwasser** – mit **Leitungswasser** als Kontrollbedingung. Durch einen standardisierten Versuchsaufbau sollte überprüft werden, ob diese Stoffe einen signifikanten Einfluss auf **Keimrate**, **Keimgeschwindigkeit** und **Pflanzenhöhe** haben und ob sich Unterschiede zwischen den einzelnen Düngemitteln erkennen lassen.
+
+---
 
 ## Experimentaufbau
-Über genau 13 Tage wurde der Einfluss der Haushaltsdünger systematisch auf Kresse getestet. Zwölf Töpfe mit jeweils 50 Samen wurden in vier Gruppen à drei Töpfe aufgeteilt:
+Der Versuch erstreckte sich über einen Zeitraum von **13 Tagen** und wurde unter kontrollierten, konstanten Bedingungen durchgeführt. Insgesamt wurden **zwölf Pflanztöpfe** verwendet, die jeweils mit **50 Kressesamen** bestückt waren. Die Töpfe wurden gleichmäßig auf vier Versuchsgruppen verteilt, um zufällige Effekte zu minimieren:
 
-- **Gruppe A (Kontrollgruppe):** Leitungswasser
-- **Gruppe B:** Espressosatzwasser (15 g/200 ml, aufgekocht)
-- **Gruppe C:** Teesatzwasser (15 g/200 ml, aufgekocht)  
-- **Gruppe D:** Bananenschalenwasser (15 g/200 ml, aufgekocht)
+- **Gruppe A (Kontrollgruppe):** Leitungswasser  
+- **Gruppe B:** Espressosatzwasser (15 g Espressosatz auf 200 ml Wasser, aufgekocht)  
+- **Gruppe C:** Teesatzwasser (15 g Teesatz auf 200 ml Wasser, aufgekocht)  
+- **Gruppe D:** Bananenschalenwasser (15 g getrocknete Bananenschale auf 200 ml Wasser, aufgekocht)
 
-Alle Töpfe standen unter identischen Bedingungen bei Raumtemperatur und erhielten täglich etwa sechs Stunden Sonneneinstrahlung. Alle zwei Tage wurden sie mit 10 ml der jeweiligen Lösung gegossen. Gemessen wurden kontinuierlich die **maximale Pflanzenhöhe** und die **Keimrate**.
+Alle Pflanzen wurden:
+- bei **Raumtemperatur** gehalten,
+- täglich etwa **sechs Stunden Sonnenlicht** ausgesetzt,
+- und **alle zwei Tage mit exakt 10 ml** der jeweiligen Lösung gegossen.
+
+Zur objektiven Bewertung des Wachstums wurden zwei zentrale Messgrößen erfasst:
+- die **Keimrate** (Anteil gekeimter Samen),
+- sowie die **maximale Pflanzenhöhe** pro Topf.
+
+Diese Parameter wurden täglich dokumentiert, um sowohl Endwerte als auch zeitliche Verläufe analysieren zu können.
+
+---
 
 ## Hypothesen
-Basierend auf den für Kresse-Wachstum entscheidenden Nährstoffen (Stickstoff, Phosphor, Kalium, Calcium) wurden folgende Hypothesen aufgestellt:
+Auf Grundlage bekannter pflanzenphysiologischer Zusammenhänge und der in den Haushaltsresten enthaltenen Mineralstoffe wurden folgende Hypothesen formuliert:
 
-1. **Bananenschalenwasser** fördert das Höhenwachstum am stärksten durch hohen Kaliumgehalt.
-2. **Kaffeesatzwasser** wirkt moderat wachstumsfördernd durch Stickstoff und Phosphor.
-3. **Teesatzwasser** zeigt gemischte Effekte, da Tannine und andere Inhaltsstoffe teilweise hemmend wirken können.
+1. **Bananenschalenwasser** fördert das Wachstum am stärksten, da es besonders kaliumreich ist und Kalium eine Schlüsselrolle bei Zellstoffwechsel und Wasserhaushalt spielt.
+2. **Espressosatzwasser** zeigt einen moderaten positiven Effekt, da es Stickstoff und Phosphor enthält, die für frühe Wachstumsprozesse relevant sind.
+3. **Teesatzwasser** wirkt uneinheitlich, da enthaltene Gerbstoffe (Tannine) die Keimung teilweise hemmen könnten.
+
+---
 
 ## Auswertung der Wachstumsraten
-![Δ Keimrate / Tag](diagrams/plakat_delta_keimrate_tag.png)
+![Δ Keimrate / Tag](diagrams/plakat_delta_keimrate_tag.png)  
 *Abb. 1: Tägliche Veränderung der Keimrate*
 
 ![Δ Max. Höhe / Tag](diagrams/plakat_delta_max_hoehe_tag.png)  
 *Abb. 2: Tägliche Veränderung der maximalen Höhe*
 
-Das Wachstum zeigte in allen Gruppen ein typisches Muster: rasches anfängliches Wachstum mit anschließender Abflachung (Abb. 1, 2). Besonders auffällig war die **Gruppe D (Bananenschalenwasser)** mit dem stabilsten und gleichmäßigsten Wachstumsverlauf über die gesamte Versuchsdauer.
+In allen Versuchsgruppen zeigte sich ein typischer biologischer Wachstumsverlauf: eine **schnelle Anfangsphase** mit hoher Dynamik, gefolgt von einer **zunehmenden Abflachung** gegen Ende des Experiments (Abb. 1 und 2). Besonders auffällig war die **Bananenschalengruppe**, die über den gesamten Zeitraum hinweg einen **gleichmäßigen und stabilen Wachstumsverlauf** aufwies, ohne starke Schwankungen.
+
+---
 
 ### Keimrate
-![Finale Keimrate](diagrams/plakat_keimrate.png)
+![Finale Keimrate](diagrams/plakat_keimrate.png)  
 *Abb. 3: Finale Keimraten nach 13 Tagen*
 
-![Anteil Keimrate vs. Zeit](diagrams/plakat_anteil_keimrate_vs_zeit.png)
+![Anteil Keimrate vs. Zeit](diagrams/plakat_anteil_keimrate_vs_zeit.png)  
 *Abb. 4: Kumulativer Keimfortschritt (t50-Marker)*
 
-Alle Düngergruppen erreichten deutlich höhere Keimraten als die Kontrollgruppe: Während Gruppe A nur ca. 25 % erreichte, lagen die Düngemittel 19–27 % höher. **Bananenschalenwasser** führte mit ca. 50 % und zeigte die geringste Varianz (Abb. 3). Der Zeitpunkt t50 (50 % der finalen Keimrate) lag bei allen Düngern etwa **zwei Tage früher** als in der Kontrollgruppe – ein klares Zeichen für beschleunigte Keimung (Abb. 4).
+Die Keimrate stellte den deutlichsten Unterschied zwischen den Gruppen dar. Während die Kontrollgruppe lediglich etwa **25 %** der Samen zur Keimung brachte, lagen alle Düngergruppen **19–27 % darüber** (Abb. 3). Den höchsten Wert erzielte **Bananenschalenwasser** mit rund **50 % Keimrate** und gleichzeitig der **geringsten Streuung** zwischen den Töpfen.
+
+Zusätzlich zeigte die zeitliche Analyse (Abb. 4), dass die mit Düngemitteln behandelten Pflanzen den Punkt t50 – also **50 % der finalen Keimrate** – im Durchschnitt **etwa zwei Tage früher** erreichten als die Kontrollgruppe. Dies weist auf eine deutlich **beschleunigte Keimung** hin.
+
+---
 
 ### Wachstumshöhe
-![Finale Maximalhöhe](diagrams/plakat_max_hoehe.png)
+![Finale Maximalhöhe](diagrams/plakat_max_hoehe.png)  
 *Abb. 5: Finale Pflanzenhöhen*
 
-![Anteil Maximalhöhe vs. Zeit](diagrams/plakat_anteil_max_hoehe_vs_zeit.png)
+![Anteil Maximalhöhe vs. Zeit](diagrams/plakat_anteil_max_hoehe_vs_zeit.png)  
 *Abb. 6: Kumulativer Höhenfortschritt*
 
-Im Gegensatz zur Keimrate waren die **finalen Höhen** in allen Gruppen nahezu identisch. Dünger beeinflussten primär die Keimung, nicht das Endwachstum. Espressosatz- und Teesatzwasser zeigten höhere Varianz, während **Bananenschalenwasser** die stabilste Höhenentwicklung ermöglichte (Abb. 5). Alle Wachstumskurven verliefen parallel, Düngemittel beschleunigten lediglich das Erreichen der halben Endhöhe (Abb. 6).
+Im Gegensatz zur Keimrate zeigte sich bei der **finalen Pflanzenhöhe** kaum ein Unterschied zwischen den Gruppen (Abb. 5). Alle Pflanzen erreichten ähnliche Endhöhen, unabhängig vom verwendeten Dünger.
 
-### Scatterplot-Analyse
-![Keimrate vs. Max. Höhe (Convex Hull)](diagrams/plakat_keimrate_vs_max_hoehe_convex.png)
-*Abb. 7: Finale Keimrate vs. Maximalhöhe pro Topf*
+Die zeitlichen Kurven (Abb. 6) verlaufen nahezu parallel, was darauf hindeutet, dass die Düngemittel **nicht das maximale Wachstum**, sondern lediglich die **Geschwindigkeit des frühen Wachstums** beeinflussen. Auch hier zeigte die Bananenschalengruppe die geringste Varianz, während Espresso- und Teesatz größere Schwankungen aufwiesen.
 
-Die Convex-Hull-Analyse verdeutlicht: Während Höhenwerte stark streuen und sich überlappen, bilden die Düngergruppen bei der Keimrate **klare Cluster** deutlich über der Kontrollgruppe. Bananenschalenwasser zeigt die kompakteste Verteilung.
+---
+
+### Finale Keimrate vs. finale Maximalhöhe
+![Keimrate vs. Max. Höhe](diagrams/plakat_keimrate_vs_max_hoehe_convex.png)  
+*Abb. 7: Zusammenhang zwischen Keimrate und Endhöhe*
+
+Dieses Diagramm verdeutlicht, dass sich die Gruppen hinsichtlich der Endhöhe stark überlappen, während die **Keimrate eine klare Trennung** zwischen Kontroll- und Düngergruppen zeigt. Besonders **Bananenschalenwasser** bildet eine kompakte, stabile Punktwolke mit hoher Keimrate.
+
+---
 
 ## Diskussion der Ergebnisse
-Einfache Haushaltsdünger **verbessern die Keimung signifikant**, ohne das Endwachstum zu beeinflussen. Der vergleichbare Effekt aller drei Mittel deutet auf gemeinsame Wirkfaktoren hin:
+Die Ergebnisse zeigen eindeutig, dass **Haushaltsdünger die Keimung von Kresse signifikant verbessern**, ohne jedoch das spätere Endwachstum zu beeinflussen. Die vergleichbaren Effekte aller drei Dünger lassen auf gemeinsame Wirkmechanismen schließen:
 
-1. **Kalium/Phosphor**: Fördern Energieübertragung und Wurzelentwicklung bei Keimung.[^1]
-2. **Leicht saurer pH-Wert (4,8–6)**: Optimiert Kresse-Keimung vs. neutrales Leitungswasser (pH 7).[^2]  
-3. **Magnesium/Calcium**: Verbessern Zellteilung und Wasseraufnahme.[^3]
+1. **Kalium und Phosphor**  
+   Diese Nährstoffe sind in allen getesteten Reststoffen enthalten. Kalium unterstützt die **Energieübertragung und den Wasserhaushalt**, während Phosphor entscheidend für die **Wurzelbildung** ist – beides zentrale Prozesse in der Keimphase.[^1]
+
+2. **Leicht saurer pH-Wert (≈ 4,8–6)**  
+   Die Extrakte waren schwach sauer, im Gegensatz zu neutralem Leitungswasser. Kresse keimt besonders gut in leicht saurem Milieu, da hier **Nährstoffe besser verfügbar** sind und enzymatische Prozesse effizienter ablaufen.[^2]
+
+3. **Magnesium und Calcium**  
+   Magnesium fördert die **Chlorophyllbildung** und damit frühe Photosynthese, während Calcium die **Zellwandstabilität** verbessert. Diese Kombination begünstigt eine schnelle und robuste Keimung.[^3]
+
+---
 
 ## Überprüfung der Hypothesen
-- **Bananenschalen**: Kein Höhenwachstum, aber beste Keimung → **teils bestätigt**
-- **Kaffeesatz**: Kein Höhen-Effekt, gute Keimung → **bestätigt**  
-- **Teesatz**: Kein Höhen-Effekt, Keimung mit hoher Varianz → **teils bestätigt**
+- **Bananenschalenwasser:** Beste Keimung, kein Höhenzuwachs → **teilweise bestätigt**
+- **Espressosatzwasser:** Gute Keimung, kein Höhen-Effekt → **bestätigt**
+- **Teesatzwasser:** Uneinheitliche Wirkung, hohe Varianz → **teilweise bestätigt**
+
+---
 
 ## Bewertung der Düngemittel
-![Performance Score](diagrams/plakat_performance_score.png)
+![Performance Score](diagrams/plakat_performance_score.png)  
 *Abb. 8: Gesamt-Performance-Score*
 
-**Score-Zusammensetzung**: 40 % frühes Wachstum (t50), 40 % Wachstumskurve, 20 % Endkeimrate.
+**Score-Zusammensetzung:**  
+- 40 % frühes Wachstum (t50)  
+- 40 % Verlauf der Wachstumskurve  
+- 20 % finale Keimrate  
 
-| Gruppe     | Score | Rang |
-|------------|-------|------|
-| Banane     | 0,77  | 1    |
-| Espresso   | 0,68  | 2    |
-| Tee        | 0,61  | 3    |
-| Kontrolle  | 0,19  | 4    |
+| Gruppe    | Score | Rang |
+|-----------|-------|------|
+| Banane    | 0,77  | 1    |
+| Espresso  | 0,68  | 2    |
+| Tee       | 0,61  | 3    |
+| Kontrolle | 0,19  | 4    |
 
-**Biomasse-Effizienz** (Keimrate × Endhöhe): Bananenschalengruppe ist **2,14× effizienter** als Kontrolle.
+Die **Biomasse-Effizienz** (Keimrate × Endhöhe) zeigt, dass die Bananenschalengruppe insgesamt **2,14-mal effizienter** ist als die Kontrollgruppe.
+
+---
 
 ## Photographische Dokumentation
+Die Gruppen sind von Links nach rechts aufgestellt: Kontrollgruppe (Leitungswasser), Espressosatzwasser, Teesatzwasser, Bananenschalenwassser
+
 ![Tag 2](photos/img0.jpg)  
-*Tag 2: Erste Keimlinge*
+*Tag 2: Erste Keimlinge sichtbar*
 
 ![Tag 3](photos/img1.jpg)  
-*Tag 3: Unterschiede werden sichtbar*
+*Tag 3: Erste Unterschiede zwischen den Gruppen*
 
 ![Tag 6](photos/img2.jpg)  
-*Tag 6: Bananenschalengruppe führend*
+*Tag 6: Bananenschalengruppe deutlich voraus*
 
-![Tag 10](photos/img3.jpg)  
-*Tag 10: Finale Höhe erreicht*
+![Tag 10](photos/img3.jpg)
+*Tag 10: Endhöhe nahezu erreicht*
 
-[^1]: Colipse Coffee, "Is Coffee Acidic? pH Levels, Taste, and Brewing", [colipsecoffee.com](https://colipsecoffee.com/blogs/coffee/acidity), 12.12.2025.
-[^2]: Akanbi et al., "Banana peels as bioactive ingredient", *Journal of Functional Foods* 95, 2022.
-[^3]: "Chapter 2: Mineral Nutrition", [scribd.com](https://de.scribd.com/document/833271679/Chapter-2), 2025.
+---
+
+[^1]: Colipse Coffee, *Is Coffee Acidic? pH Levels, Taste, and Brewing*, 12.12.2025.  
+[^2]: Akanbi et al., *Banana peels as bioactive ingredient*, Journal of Functional Foods 95, 2022.  
+[^3]: *Chapter 2: Mineral Nutrition*, Scribd, 2025.
